@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Developer Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 24px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #334155;
+    }
+
+    header h2 { color: #38bdf8; }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin-left: 22px;
+    }
+
+    .hero {
+      min-height: 65vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 70px 10%;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 64px);
+      line-height: 1.15;
+      margin: 15px 0;
+    }
+
+    .hero h1 span { color: #38bdf8; }
+
+    .hero p {
+      color: #cbd5e1;
+      max-width: 600px;
+      font-size: 18px;
+    }
+
+    .tag {
+      color: #38bdf8;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 24px;
+      background: #0284c7;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      width: fit-content;
+    }
+
+    section { padding: 55px 10%; }
+
+    section h2 {
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #334155;
+    }
+
+    .card h3 { color: #38bdf8; margin-bottom: 10px; }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #94a3b8;
+      border-top: 1px solid #334155;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>DevPortfolio</h2>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="tag">Hello, World!</div>
+      <h1>I'm a <span>Software Developer</span></h1>
+      <p>
+        I enjoy learning technology, building applications,
+        and exploring cloud computing with Microsoft Azure.
+      </p>
+      <a class="button" href="#projects">Explore My Work</a>
+    </div>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I'm a developer learning modern web technologies and cloud
+        platforms. This portfolio is my first Azure Static Web App project.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>My Skills</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>HTML & CSS</h3>
+          <p>Building responsive web pages.</p>
+        </div>
+        <div class="card">
+          <h3>JavaScript</h3>
+          <p>Adding interactivity to websites.</p>
+        </div>
+        <div class="card">
+          <h3>Azure</h3>
+          <p>Learning cloud infrastructure and services.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Azure VM Website</h3>
+          <p>A website hosted using an Azure Virtual Machine and Nginx.</p>
+        </div>
+        <div class="card">
+          <h3>Static Web App</h3>
+          <p>This portfolio, deployed using Azure Static Web Apps.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Built with HTML & CSS | Hosted on Azure
+  </footer>
+
+</body>
+</html>
